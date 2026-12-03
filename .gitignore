@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: never commit these
+.env
+
+# Terraform (for stage 5)
+.terraform/
+*.tfstate
+*.tfstate.*

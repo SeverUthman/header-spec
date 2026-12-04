@@ -1,0 +1,17 @@
+#Python leftovers:
+**/.venv
+**/__pycache__
+**/*.pyc
+
+# Git history:
+.git
+.gitignore
+
+# Secrets:
+**/.env
+
+# Not part of the app 
+infra/
+.github/
+README.md
+.vscode/
